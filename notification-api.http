@@ -1,0 +1,5 @@
+### Отправить уведомление о создании аккаунта
+POST http://localhost:8081/api/notifications/send?operation=CREATE&email=test@example.com
+
+### Отправить уведомление об удалении аккаунта
+POST http://localhost:8081/api/notifications/send?operation=DELETE&email=test@example.com
