@@ -14,7 +14,7 @@ public class KafkaConsumerService {
         this.emailService = emailService;
     }
 
-    @KafkaListener(topics = "user-events", groupId = "notification-service")
+    @KafkaListener(topics = "user-events")
     public void listen(UserEvent event) {
 
         System.out.println("Получено событие из Kafka:");
